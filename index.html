@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Temperature Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="converter">
+    <h1>🌤 Weather Temp Converter 🌈</h1>
+    <input type="number" placeholder="Enter Temperature" id="tempInput">
+    
+    <select id="unitSelect">
+      <option value="C">Celsius</option>
+      <option value="F">Fahrenheit</option>
+      <option value="K">Kelvin</option>
+    </select>
+    
+    <select id="convertTo">
+      <option value="C">Celsius</option>
+      <option value="F">Fahrenheit</option>
+      <option value="K">Kelvin</option>
+    </select>
+    
+    <button id="convertBtn">Convert</button>
+    <div class="result" id="result">Converted temperature will appear here</div>
+  </div>
+
+  <!-- Link JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

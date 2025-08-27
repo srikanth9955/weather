@@ -1,0 +1,92 @@
+/* CSS: style.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url('weather1.jpg') no-repeat center center/cover;
+  animation: backgroundSlide 20s infinite alternate;
+}
+
+@keyframes backgroundSlide {
+  0% { background-position: center top; }
+  50% { background-position: center center; }
+  100% { background-position: center bottom; }
+}
+
+.converter {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #f6d365, #fda085);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 6s linear infinite;
+}
+
+@keyframes rainbow {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+input, select, button {
+  padding: 10px 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  text-align: center;
+}
+
+input:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 15px rgba(255,255,255,0.6);
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+button {
+  cursor: pointer;
+  background: linear-gradient(90deg, #f6d365, #fda085);
+  color: #fff;
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255,255,255,0.7);
+}
+
+.result {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff6a6a, #f7ff00, #1affd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0%{text-shadow: 0 0 5px #fff, 0 0 10px #ff6a6a, 0 0 20px #f7ff00}
+  100%{text-shadow: 0 0 10px #1affd5, 0 0 20px #f7ff00, 0 0 30px #ff6a6a}
+}
